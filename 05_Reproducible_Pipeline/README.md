@@ -30,7 +30,7 @@ data/raw/        immutable source file              not in Git (626 MB)
 data/interim/    validated, flattened turns         not in Git (regenerable)
         │  src/transform.py  target variable + leakage flag
         ▼
-data/processed/  model-ready table (3.5 MB)         committed
+data/processed/  model-ready table (3.5 MB)         not in Git (regenerable)
         │
 data/DATA_MANIFEST.json  checksum, row count and lineage of every zone
 ```
@@ -51,7 +51,7 @@ pip install -r requirements.txt
 
 # A) full pipeline from the source (downloads 626 MB from Hugging Face)
 PYTHONHASHSEED=0 python -m src.pipeline
-# B) quick path from the committed processed table
+# B) quick path, once the processed table exists locally (after running A once)
 PYTHONHASHSEED=0 python -m src.pipeline --from-processed
 ```
 
@@ -87,7 +87,7 @@ Seeds change the cross-validation folds and therefore the selected hyper-paramet
 | Requirement | How it is met |
 |---|---|
 | ≥ 4 commits | History in small, labelled steps (`git log`) |
-| Same data for everyone | Source pinned to a Hugging Face commit; raw file accepted only if size and SHA-256 match; processed table committed with its checksum in `DATA_MANIFEST.json` |
+| Same data for everyone | Source pinned to a Hugging Face commit; raw file accepted only if size and SHA-256 match; processed table regenerated locally and verified against its checksum in `DATA_MANIFEST.json` |
 | Data pipeline, not only a model | Separate ingest → validate → transform stages with a data-quality report (`reports/data_quality.json`) |
 | No data leakage | Cohort split with disjoint students, grouped CV, all learned steps inside `Pipeline` |
 | Fixed randomness | Python/NumPy seeds; seeds passed to the CV splitter and the solver; `n_jobs=1`; `PYTHONHASHSEED=0`; gzip written with a fixed timestamp |
@@ -98,6 +98,8 @@ Seeds change the cross-validation folds and therefore the selected hyper-paramet
 ## Stranger test · Prueba del extraño
 
 Before submission the pipeline was cloned into an empty folder and a new virtual environment was created from `requirements.txt` only. Both paths were run: (A) rebuilding every zone from the raw file and (B) starting from the committed processed table. In both, `DATA_MANIFEST.json`, `results_summary.csv` and `results_by_seed.csv` were byte-identical to the committed versions; the only change was the `git_commit` field in `selected_model.json`, which records the commit that produced the run.
+
+**Note · Nota (December 2026).** The processed table was removed from the repository and from its Git history because it reproduced StudyChat prompts and pseudonymous student identifiers outside the dataset's gated access on Hugging Face. Path B now requires running path A once; the checksums in `DATA_MANIFEST.json` still verify the regenerated table. · La tabla procesada se retiró del repositorio y de su historial de Git porque reproducía preguntas de StudyChat e identificadores seudonimizados de estudiantes fuera del acceso condicionado del dataset en Hugging Face. La ruta B ahora requiere ejecutar una vez la ruta A; las sumas de verificación de `DATA_MANIFEST.json` siguen verificando la tabla regenerada.
 
 ## Limitations · Limitaciones
 
