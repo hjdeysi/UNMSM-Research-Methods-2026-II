@@ -16,6 +16,7 @@
 - [Deliverable 06 - Reproducibility Audit Report](06_Reproducibility_Audit/)
 - [Deliverable 07 - Model Card + Datasheet](07_Model_Card_Datasheet/)
 - [Deliverable 08 - Research Ethics Protocol](08_Ethics_Protocol/)
+- [Deliverable 09 - Data Management Plan + Legal Compliance Checklist (Session 11)](09_Data_Management_Plan/)
 - [Deliverable 10 - Bias Audit Report (Session 12)](10_Bias_Audit/)
 
 This repository contains the weekly deliverables developed throughout the course. New deliverables will be added progressively during the semester.
