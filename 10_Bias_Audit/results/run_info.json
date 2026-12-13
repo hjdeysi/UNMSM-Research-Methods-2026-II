@@ -1,0 +1,16 @@
+{
+  "build_log": {
+    "rows_initial": 32593,
+    "dropped_unregistered_by_day_28": 5055,
+    "dropped_missing_imd": 1028,
+    "rows_final": 26510,
+    "unique_students": 23935
+  },
+  "eg_models_seed42": 12,
+  "versions": {
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "aif360": "0.6.1",
+    "fairlearn": "0.13.0"
+  }
+}
