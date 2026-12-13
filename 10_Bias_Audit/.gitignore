@@ -1,0 +1,5 @@
+data/raw/*
+data/processed/*
+!data/raw/README.md
+!data/processed/README.md
+__pycache__/
