@@ -15,5 +15,7 @@
 - [Deliverable 05 - Reproducible Data + ML Pipeline](05_Reproducible_Pipeline/)
 - [Deliverable 06 - Reproducibility Audit Report](06_Reproducibility_Audit/)
 - [Deliverable 07 - Model Card + Datasheet](07_Model_Card_Datasheet/)
+- [Deliverable 08 - Research Ethics Protocol](08_Ethics_Protocol/)
+- [Deliverable 10 - Bias Audit Report (Session 12)](10_Bias_Audit/)
 
 This repository contains the weekly deliverables developed throughout the course. New deliverables will be added progressively during the semester.
