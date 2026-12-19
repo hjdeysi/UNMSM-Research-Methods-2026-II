@@ -86,7 +86,7 @@ Seeds change the cross-validation folds and therefore the selected hyper-paramet
 
 | Requirement | How it is met |
 |---|---|
-| ≥ 4 commits | History in small, labelled steps (`git log`) |
+| ≥ 4 commits | Developed in 12 small, labelled commits in [`hjdeysi/studychat-repro-pipeline`](https://github.com/hjdeysi/studychat-repro-pipeline/commits/main); this course repository holds the final version |
 | Same data for everyone | Source pinned to a Hugging Face commit; raw file accepted only if size and SHA-256 match; processed table regenerated locally and verified against its checksum in `DATA_MANIFEST.json` |
 | Data pipeline, not only a model | Separate ingest → validate → transform stages with a data-quality report (`reports/data_quality.json`) |
 | No data leakage | Cohort split with disjoint students, grouped CV, all learned steps inside `Pipeline` |
