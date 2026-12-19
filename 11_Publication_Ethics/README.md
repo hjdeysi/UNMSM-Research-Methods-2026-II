@@ -17,6 +17,11 @@ Forensic post-mortem of a retracted AI article, in six sections (metadata, viola
 
 ## Deliverable 2 · Personal AI Use Policy
 
-In preparation.
+Signed personal policy for the doctoral thesis and derived articles: AI tools used (D0), green/amber/red classification with the criterion that separates amber from red in design decisions (D1), system analysis across six research stages, prompt-log location (D2), red line (D3) and a template disclosure statement (D4).
+
+| File | What it is |
+|---|---|
+| `Politica_personal_de_uso_de_IA.docx` | Personal AI Use Policy (Spanish) |
+| `Personal_AI_Use_Policy.docx` | Personal AI Use Policy (English translation) |
 
 AI use is declared inside each document.
