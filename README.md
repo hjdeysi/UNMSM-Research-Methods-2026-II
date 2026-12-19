@@ -18,5 +18,6 @@
 - [Deliverable 08 - Research Ethics Protocol](08_Ethics_Protocol/)
 - [Deliverable 09 - Data Management Plan + Legal Compliance Checklist (Session 11)](09_Data_Management_Plan/)
 - [Deliverable 10 - Bias Audit Report (Session 12)](10_Bias_Audit/)
+- [Deliverable 11 - Publication Ethics: Retracted Paper Analysis + Personal AI Use Policy (Session 13)](11_Publication_Ethics/)
 
 This repository contains the weekly deliverables developed throughout the course. New deliverables will be added progressively during the semester.
