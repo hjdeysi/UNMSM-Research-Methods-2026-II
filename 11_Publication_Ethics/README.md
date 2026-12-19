@@ -1,0 +1,22 @@
+# 11 · Publication Ethics (Session 13)
+
+Session 13 deliverables: publication ethics, scientific integrity and responsible AI use.
+
+## Deliverable 1 · Retracted Paper Analysis
+
+Forensic post-mortem of a retracted AI article, in six sections (metadata, violation, detection, system analysis, forensic check, personal transfer).
+
+- Article: Asif, M., & Gouqing, Z. (2024). Innovative application of artificial intelligence in a multi-dimensional communication research analysis: a critical review. *Discover Artificial Intelligence, 4*, 37. https://doi.org/10.1007/s44163-024-00134-3
+- Retraction notice (3 October 2026): https://doi.org/10.1007/s44163-026-02440-4
+- Violation: undisclosed AI use.
+
+| File | What it is |
+|---|---|
+| `Analisis_de_un_articulo_retractado.docx` | Retracted Paper Analysis (Spanish) |
+| `Retracted_Paper_Analysis.docx` | Retracted Paper Analysis (English translation) |
+
+## Deliverable 2 · Personal AI Use Policy
+
+In preparation.
+
+AI use is declared inside each document.
