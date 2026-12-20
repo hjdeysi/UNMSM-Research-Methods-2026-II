@@ -1,0 +1,12 @@
+D05 · Colab notebooks for the Session 14 live demo · Notebooks de Colab para la demostración de la sesión 14
+20 December 2026 · 20 de diciembre de 2026
+
+Option A · Hugging Face (rebuilds raw -> interim -> processed from the pinned revision; needs a Hugging Face token with access to StudyChat)
+Opción A · Hugging Face (reconstruye raw -> interim -> processed desde la revisión fija; requiere un token de Hugging Face con acceso a StudyChat)
+https://colab.research.google.com/drive/19gdrGu0hXoNbpWWMs-J5bs_r0dyvJz6m?usp=sharing
+
+Option B · local file (uploads the processed table and verifies it by its SHA-256; no 626 MB download)
+Opción B · archivo local (sube la tabla procesada y la verifica por su huella SHA-256; sin descargar los 626 MB)
+https://colab.research.google.com/drive/1Pus26QMMIOfDmylVIOov7UCopXOSQXwk?usp=sharing
+
+Original notebook in this folder · Notebook original en esta carpeta: D05_StudyChat_Reproducible_Pipeline.ipynb
