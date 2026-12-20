@@ -58,6 +58,13 @@ PYTHONHASHSEED=0 python -m src.pipeline --from-processed
 `PYTHONHASHSEED=0` must precede `python`: it only takes effect when the interpreter starts. Single seed: `PYTHONHASHSEED=0 python -m src.train --seed 42`. Browse runs: `mlflow ui --backend-store-uri sqlite:///mlflow.db`.
 Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hjdeysi/UNMSM-Research-Methods-2026-II/blob/main/05_Reproducible_Pipeline/notebooks/D05_StudyChat_Reproducible_Pipeline.ipynb) (`notebooks/D05_StudyChat_Reproducible_Pipeline.ipynb`). Steps 2A–2B need a Hugging Face account with access to StudyChat (gated) and download ~626 MB; the rebuilt table is checked against the committed SHA-256 before any result is computed.
 
+**Session 14 live-demo versions · Versiones para la demostración de la sesión 14** (20 December 2026; links also in [`notebooks/Colab_links_session14.txt`](notebooks/Colab_links_session14.txt)):
+- **Option A · Hugging Face:** rebuilds raw → interim → processed from the pinned revision (needs a Hugging Face token with access to StudyChat). <https://colab.research.google.com/drive/19gdrGu0hXoNbpWWMs-J5bs_r0dyvJz6m?usp=sharing>
+- **Option B · local file:** uploads the processed table and verifies it against its SHA-256, without downloading the 626 MB source. <https://colab.research.google.com/drive/1Pus26QMMIOfDmylVIOov7UCopXOSQXwk?usp=sharing>
+
+Both add a content check: the SHA-256 of the `.gz` file depends on the compression library of the environment (Colab uses standard zlib; the committed table was written with zlib-ng), so a rebuilt table can show a different compressed hash with identical content. The check compares the SHA-256 of the decompressed content (15,772,784 bytes; `052912268fa769bc…159dff`). Both also run three extra seeds (42, 7, 123) after step 5.
+Ambas versiones añaden una comprobación del contenido: la huella del `.gz` depende de la librería de compresión del entorno, así que una tabla reconstruida puede tener otra huella comprimida con el mismo contenido; la comprobación compara la huella del contenido descomprimido. También prueban tres semillas adicionales (42, 7 y 123) después del paso 5.
+
 ## Protocol · Protocolo
 
 - **Split by cohort:** train = Fall 2024 (6,863 turns, 84 students), test = Spring 2025 (9,987 turns, 119 students). No student appears in both (checked by `src/checks.py`).
