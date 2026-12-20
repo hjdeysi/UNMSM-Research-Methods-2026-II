@@ -12,8 +12,10 @@ Forensic post-mortem of a retracted AI article, in six sections (metadata, viola
 
 | File | What it is |
 |---|---|
-| `Analisis_de_un_articulo_retractado.docx` | Retracted Paper Analysis (Spanish) |
-| `Retracted_Paper_Analysis.docx` | Retracted Paper Analysis (English translation) |
+| `Analisis_de_un_articulo_retractado.pdf` | Retracted Paper Analysis (Spanish) |
+| `Analisis_de_un_articulo_retractado.docx` | Retracted Paper Analysis (Spanish), editable Word version |
+| `Retracted_Paper_Analysis.pdf` | Retracted Paper Analysis (English translation) |
+| `Retracted_Paper_Analysis.docx` | Retracted Paper Analysis (English translation), editable Word version |
 
 ## Deliverable 2 · Personal AI Use Policy
 
@@ -21,7 +23,9 @@ Signed personal policy for the doctoral thesis and derived articles: AI tools us
 
 | File | What it is |
 |---|---|
-| `Politica_personal_de_uso_de_IA.docx` | Personal AI Use Policy (Spanish) |
-| `Personal_AI_Use_Policy.docx` | Personal AI Use Policy (English translation) |
+| `Politica_personal_de_uso_de_IA.pdf` | Personal AI Use Policy (Spanish) |
+| `Politica_personal_de_uso_de_IA.docx` | Personal AI Use Policy (Spanish), editable Word version |
+| `Personal_AI_Use_Policy.pdf` | Personal AI Use Policy (English translation) |
+| `Personal_AI_Use_Policy.docx` | Personal AI Use Policy (English translation), editable Word version |
 
 AI use is declared inside each document.
