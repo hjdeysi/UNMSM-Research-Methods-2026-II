@@ -19,6 +19,7 @@
 - [Deliverable 09 - Data Management Plan + Legal Compliance Checklist (Session 11)](09_Data_Management_Plan/)
 - [Deliverable 10 - Bias Audit Report (Session 12)](10_Bias_Audit/)
 - [Deliverable 11 - Publication Ethics: Retracted Paper Analysis + Personal AI Use Policy (Session 13)](11_Publication_Ethics/)
+- [Deliverable 12 - The Reviewer's Chair: Self-review of the Ethics Protocol (Session 14)](12_Reviewers_Chair/)
 
 Dated history of every deliverable: [VERSION_HISTORY.md](VERSION_HISTORY.md)
 
