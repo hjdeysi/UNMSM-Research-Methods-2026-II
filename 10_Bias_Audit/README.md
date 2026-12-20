@@ -14,8 +14,10 @@ jupyter nbconvert --to notebook --execute notebooks/bias_audit_oulad.ipynb
 
 | Path | What it is |
 |---|---|
-| `Informe_de_auditoria_de_sesgo.docx` | Bias audit report (Spanish) |
-| `Bias_audit_report.docx` | Bias audit report (English translation) |
+| `Informe_de_auditoria_de_sesgo.pdf` | Bias audit report (Spanish) |
+| `Informe_de_auditoria_de_sesgo.docx` | Bias audit report (Spanish), editable Word version |
+| `Bias_audit_report.pdf` | Bias audit report (English translation) |
+| `Bias_audit_report.docx` | Bias audit report (English translation), editable Word version |
 | `src/ingest.py` | Download from UCI (DOI 10.24432/C5KK69, CC BY 4.0) with MD5 check |
 | `src/features.py` | Inclusion rules, label, protected attribute and day-28 features |
 | `src/make_notebook.py` | Builds and executes the notebook |
