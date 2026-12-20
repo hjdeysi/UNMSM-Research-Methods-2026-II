@@ -13,7 +13,7 @@ Student: Deisy Lizbeth Acosta Ticse
 | Component | File |
 |---|---|
 | 1. Key articles from a documented Boolean search in Semantic Scholar (brief: 10; minimum later set by the instructor: 22; included: 27) | Search string and log: [`search/search_notes.md`](search/search_notes.md), [`search/run_search.py`](search/run_search.py), [`search/search_log.tsv`](search/search_log.tsv) · Included studies: [`synthesis/D04_extraction_and_gaps.xlsx`](synthesis/D04_extraction_and_gaps.xlsx) (sheet *Extraction_matrix*) · Zotero/Mendeley import: [`synthesis/D04_included_27.ris`](synthesis/D04_included_27.ris) |
-| 2. PRISMA 2020 flow diagram (official template), four phases, counts that add up | Current (round 2, 20 Dec 2026): [`prisma/PRISMA_2020_flow_D04.pdf`](prisma/PRISMA_2020_flow_D04.pdf) (counts in [`prisma/counts.json`](prisma/counts.json)) · Round 1 version on the official Word template (24 Oct 2026, superseded): [`prisma/PRISMA_2020_flow_D04_Acosta.pdf`](prisma/PRISMA_2020_flow_D04_Acosta.pdf) |
+| 2. PRISMA 2020 flow diagram (official template), four phases, counts that add up | [`prisma/PRISMA_2020_flow_D04_Acosta.pdf`](prisma/PRISMA_2020_flow_D04_Acosta.pdf) (official template, updated 20 Dec 2026; counts in [`prisma/counts.json`](prisma/counts.json); scripted version: [`prisma/PRISMA_2020_flow_D04.pdf`](prisma/PRISMA_2020_flow_D04.pdf)) |
 | 3. Gap analysis table (knowledge · methodological · contextual · theoretical) with evidence from the corpus | [`synthesis/D04_extraction_and_gaps.xlsx`](synthesis/D04_extraction_and_gaps.xlsx) (sheet *Gap_analysis*) |
 
 ## Method record
