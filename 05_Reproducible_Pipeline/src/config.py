@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # --- Data lake zones -------------------------------------------------------
 # raw       : immutable copy of the source file, verified by SHA-256 (never edited, never committed)
 # interim   : rows that passed schema validation, flattened (regenerable, not committed)
-# processed : model-ready table with the target variable (small, committed)
+# processed : model-ready table with the target variable (regenerable, not committed)
 DATA_DIR = ROOT / "data"
 RAW_DIR = DATA_DIR / "raw"
 INTERIM_DIR = DATA_DIR / "interim"
