@@ -13,7 +13,7 @@ Student: Deisy Lizbeth Acosta Ticse · Instructor: Dr. Loveleen Gaur
 | | |
 |---|---|
 | Source | Hugging Face dataset `wmcnicho/StudyChat`, revision `24d7987d9fbb30d9da12acc53455a10f1cdd2d7f` |
-| Paper | McNichols, Ikram & Lan (2026), LAK26, pp. 53–63 · arXiv:2503.07928 |
+| Paper | McNichols, Ikram & Lan (2026), LAK26, pp. 53–63 · https://doi.org/10.1145/3785022.3785029 · arXiv:2503.07928 |
 | License | CC BY 4.0 (attribution above) |
 | Content | 16,851 student turns, 2,214 chats, 203 consenting students, COMPSCI 383 (UMass Amherst), Fall 2024 and Spring 2025 |
 | Raw file | `data.jsonl`, 626,248,888 bytes, SHA-256 `67927f73…c6601e130` |
@@ -56,7 +56,7 @@ PYTHONHASHSEED=0 python -m src.pipeline --from-processed
 ```
 
 `PYTHONHASHSEED=0` must precede `python`: it only takes effect when the interpreter starts. Single seed: `PYTHONHASHSEED=0 python -m src.train --seed 42`. Browse runs: `mlflow ui --backend-store-uri sqlite:///mlflow.db`.
-Colab: open `notebooks/D05_StudyChat_Reproducible_Pipeline.ipynb` (committed already executed, with all outputs visible).
+Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hjdeysi/UNMSM-Research-Methods-2026-II/blob/main/05_Reproducible_Pipeline/notebooks/D05_StudyChat_Reproducible_Pipeline.ipynb) (`notebooks/D05_StudyChat_Reproducible_Pipeline.ipynb`). Steps 2A–2B need a Hugging Face account with access to StudyChat (gated) and download ~626 MB; the rebuilt table is checked against the committed SHA-256 before any result is computed.
 
 ## Protocol · Protocolo
 
@@ -115,4 +115,4 @@ Claude (Anthropic) helped design the pipeline, write the code and this README, a
 
 ## Citation · Cita
 
-McNichols, H., Ikram, F., & Lan, A. (2026). The StudyChat Dataset: Analyzing Student Dialogues With ChatGPT in an Artificial Intelligence Course. *Proceedings of the 16th International Learning Analytics and Knowledge Conference (LAK26)*, 53–63.
+McNichols, H., Ikram, F., & Lan, A. (2026). The StudyChat Dataset: Analyzing Student Dialogues With ChatGPT in an Artificial Intelligence Course. *Proceedings of the 16th International Learning Analytics and Knowledge Conference (LAK26)*, 53–63. https://doi.org/10.1145/3785022.3785029
